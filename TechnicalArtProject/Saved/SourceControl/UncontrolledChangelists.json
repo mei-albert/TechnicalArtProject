@@ -1,0 +1,23 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/malca/OneDrive/Documentos/Unreal Projects/TechnicalArtProject/Content/NiagaraVFX/NS_Tutorial.uasset",
+				"C:/Users/malca/OneDrive/Documentos/Unreal Projects/TechnicalArtProject/Content/NiagaraVFX/NS_VerticalBeam.uasset",
+				"C:/Users/malca/OneDrive/Documentos/Unreal Projects/TechnicalArtProject/Content/Models/SM_Cylinder01.uasset",
+				"C:/Program Files/Epic Games/UE_5.6/Engine/Content/EngineDebugMaterials/VertexColorViewMode_AlphaAsColor.uasset",
+				"C:/Program Files/Epic Games/UE_5.6/Engine/Content/EngineDebugMaterials/VertexColorViewMode_ColorOnly.uasset",
+				"C:/Users/malca/OneDrive/Documentos/Unreal Projects/TechnicalArtProject/Content/Materials/M_Fresnel.uasset",
+				"C:/Users/malca/OneDrive/Documentos/Unreal Projects/TechnicalArtProject/Content/Materials/M_Fresnel_Inst.uasset",
+				"C:/Users/malca/OneDrive/Documentos/Unreal Projects/TechnicalArtProject/Content/Materials/M_Voronoi.uasset",
+				"C:/Users/malca/OneDrive/Documentos/Unreal Projects/TechnicalArtProject/Content/Textures/T_Voronoi01.uasset",
+				"C:/Users/malca/OneDrive/Documentos/Unreal Projects/TechnicalArtProject/Content/Materials/M_Voronoi_Inst.uasset",
+				"C:/Users/malca/OneDrive/Documentos/Unreal Projects/TechnicalArtProject/Content/Materials/MI_Fresnel_Inst.uasset",
+				"C:/Users/malca/OneDrive/Documentos/Unreal Projects/TechnicalArtProject/Content/NiagaraVFX/NS_Empty.uasset"
+			]
+		}
+	]
+}
